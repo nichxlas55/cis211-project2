@@ -19,7 +19,7 @@ Root & Bloom Plant Co. is a fictional neighborhood plant shop designed for apart
 *(Paste your GitHub Pages URL here after publishing.)*
 
 ## Assets and Credits
-- The two SVG illustrations and `assets/form-demo.js` were supplied with the CIS 211 course materials and are documented in `assets/CREDITS.txt`.
+- The two PNG illustrations are from google and `assets/form-demo.js` was supplied with the CIS 211 course materials and is documented in `assets/CREDITS.txt`.
 
 ## Demo Form & Scope Limitations
 The contact form uses the supplied `assets/form-demo.js` helper to validate locally and prevent real submission. No messages are sent, no orders or bookings are created, and all prices and hours are fictional.
