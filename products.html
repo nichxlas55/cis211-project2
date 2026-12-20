@@ -3,34 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Products | Your business</title>
+  <title>Products | Root &amp; Bloom Plant Co.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful products or services page heading</h1>
+    <p class="site-brand">Root &amp; Bloom Plant Co.</p>
+    <h1>Plants &amp; Starter Care Kits</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" aria-current="page">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
   <main id="main-content">
-    <!-- TODO: Add at least four named products or services with meaningful
-         details. Label sample prices as fictional. Use clear headings and
-         lists or other suitable semantic HTML. Do not build a real checkout. -->
     <section>
-      <h2>TODO: Our products or services</h2>
-      <p>TODO: Explain the choices available to your intended audience.</p>
+      <h2>Our Offerings</h2>
+      <p>All prices listed below are fictional sample prices for demonstration purposes. No real purchases are processed on this site.</p>
+
+      <div class="filter-controls">
+        <label for="category-filter">Filter by care trait:</label>
+        <select id="category-filter">
+          <option value="all">All offerings</option>
+          <option value="low-light">Low-Light Friendly</option>
+          <option value="pet-safe">Pet-Safe</option>
+          <option value="kit">Care Kits</option>
+          <option value="rare">Rare Collector (None in stock)</option>
+        </select>
+        <p id="filter-status" role="status">Showing all 4 offerings.</p>
+      </div>
+
+      <div class="product-grid" id="product-list">
+        <article class="product-card" data-category="low-light">
+          <h3>Snake Plant (6-inch pot)</h3>
+          <p class="price">Sample price: $24.00</p>
+          <ul>
+            <li>Light: Low to bright indirect</li>
+            <li>Water: Every 2–3 weeks</li>
+            <li>Pet-safe: No (mildly toxic if ingested)</li>
+          </ul>
+        </article>
+
+        <article class="product-card" data-category="low-light">
+          <h3>ZZ Plant (6-inch pot)</h3>
+          <p class="price">Sample price: $28.00</p>
+          <ul>
+            <li>Light: Low to medium indirect</li>
+            <li>Water: Every 3 weeks</li>
+            <li>Pet-safe: No (keep out of reach of pets)</li>
+          </ul>
+        </article>
+
+        <article class="product-card" data-category="pet-safe">
+          <h3>Spider Plant (4-inch pot)</h3>
+          <p class="price">Sample price: $16.00</p>
+          <ul>
+            <li>Light: Bright indirect</li>
+            <li>Water: Once a week</li>
+            <li>Pet-safe: Yes (non-toxic to cats and dogs)</li>
+          </ul>
+        </article>
+
+        <article class="product-card" data-category="kit">
+          <h3>Beginner Repotting Kit</h3>
+          <p class="price">Sample price: $18.00</p>
+          <ul>
+            <li>Includes: Peat-free soil blend, perlite, and wooden trowel</li>
+            <li>Best for: Refreshing 4- to 6-inch indoor pots</li>
+            <li>Pet-safe: Yes (organic, fertilizer-free mix)</li>
+          </ul>
+        </article>
+      </div>
     </section>
-    <!-- Later: add space for two useful student-written JavaScript features
-         after the JavaScript lessons. Do not count the supplied form helper. -->
+
+    <section aria-labelledby="estimator-title">
+      <h2 id="estimator-title">Sample Bundle Estimator</h2>
+      <p>Use this browser-side calculator to preview a fictional cost estimate. This is not a binding quote or checkout.</p>
+      <form id="estimator-form">
+        <label for="estimator-item">Choose an item:</label>
+        <select id="estimator-item">
+          <option value="">-- Select a plant or kit --</option>
+          <option value="24">Snake Plant ($24.00)</option>
+          <option value="28">ZZ Plant ($28.00)</option>
+          <option value="16">Spider Plant ($16.00)</option>
+          <option value="18">Beginner Repotting Kit ($18.00)</option>
+        </select>
+
+        <label for="estimator-qty">Quantity:</label>
+        <input type="number" id="estimator-qty" min="1" step="1" placeholder="e.g., 2">
+
+        <button type="submit">Calculate sample estimate</button>
+      </form>
+      <p id="estimator-result" role="status">Enter an item and quantity to see a fictional sample estimate.</p>
+    </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+  <footer>
+    <p>Fictional student demonstration. No orders or messages are processed.</p>
+  </footer>
 </body>
 </html>
