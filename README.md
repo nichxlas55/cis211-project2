@@ -16,7 +16,7 @@ Root & Bloom Plant Co. is a fictional neighborhood plant shop designed for apart
 2. **Sample Bundle Estimator (`products.html`)**: Lets visitors select an item and enter a quantity, validates against empty/zero/negative/non-integer values, and shows a clearly labeled fictional sample estimate.
 
 ## Live Site
-*(Paste your GitHub Pages URL here after publishing.)*
+https://nichxlas55.github.io/cis211-project2/index.html
 
 ## Assets and Credits
 - The two PNG illustrations are from google and `assets/form-demo.js` was supplied with the CIS 211 course materials and is documented in `assets/CREDITS.txt`.
