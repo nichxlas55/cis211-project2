@@ -1,31 +1,25 @@
-# Project #2 — Replace with your fictional business name
+# Root & Bloom Plant Co. — CIS 211 Project #2
 
-This repository contains a fictional student demonstration, not an operating business.
+This repository contains a fictional student demonstration website, not an operating business.
 
-## Purpose and audience
-TODO: Explain the business and the people the site is designed to help.
+## Purpose and Audience
+Root & Bloom Plant Co. is a fictional neighborhood plant shop designed for apartment dwellers, college students, and first-time plant owners looking for low-light, pet-safe, and easy-care indoor plants and starter kits.
 
 ## Pages
-- `index.html`: TODO
-- `products.html`: TODO
-- `about.html`: TODO
-- `contact.html`: TODO
+- `index.html`: Business introduction, highlights, links to Products and Contact, and a plant showcase image.
+- `products.html`: Four named plants/care kits with fictional sample prices, plus both student-written JavaScript features.
+- `about.html`: Business story, target audience, three core values, a care image, and an external ASPCA plant-safety link.
+- `contact.html`: Fictional weekly hours table and a labeled local-only demo inquiry form.
 
-## Live site
-TODO: Add your GitHub Pages site address after publishing.
+## JavaScript Features (`script.js`)
+1. **Plant Category Filter (`products.html`)**: Filters offerings by care trait (`All`, `Low-Light`, `Pet-Safe`, `Care Kits`, and a no-results test option) and updates the live status text.
+2. **Sample Bundle Estimator (`products.html`)**: Lets visitors select an item and enter a quantity, validates against empty/zero/negative/non-integer values, and shows a clearly labeled fictional sample estimate.
 
-## Assets and credits
-The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
-TODO: Identify any additional permitted sources you actually use.
+## Live Site
+*(Paste your GitHub Pages URL here after publishing.)*
 
-## Demo form limitation
-The form uses a supplied helper to prevent submission. It validates locally, but does
-not send a message or store the entered values. Use fictional test data only.
+## Assets and Credits
+- The two SVG illustrations and `assets/form-demo.js` were supplied with the CIS 211 course materials and are documented in `assets/CREDITS.txt`.
 
-Do not put student IDs, home addresses, real customer details, passwords, or private
-assignment reports in this public repository.
-
-## Development phases
-Start with HTML in this repository; add styles.css and two student-written features
-in script.js during later lessons. The HTML workshop is ungraded support, not a
-separate site or submission. The final Project #2 guide controls requirements.
+## Demo Form & Scope Limitations
+The contact form uses the supplied `assets/form-demo.js` helper to validate locally and prevent real submission. No messages are sent, no orders or bookings are created, and all prices and hours are fictional.
